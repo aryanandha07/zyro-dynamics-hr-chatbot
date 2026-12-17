@@ -1,0 +1,12 @@
+streamlit>=1.38.0
+langchain>=0.3.0
+langchain-community>=0.3.0
+langchain-google-genai>=2.0.0
+langchain-huggingface>=0.1.0
+langchain-core>=0.3.0
+langchain-text-splitters>=0.3.0
+faiss-cpu>=1.8.0
+pypdf>=4.0.0
+sentence-transformers>=3.0.0
+langsmith>=0.1.125
+python-dotenv>=1.0.1
